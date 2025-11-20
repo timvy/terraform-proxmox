@@ -1,0 +1,22 @@
+# Example terraform.tfvars file
+# Copy this file to terraform.tfvars and update with your values
+
+target_node   = "pve"
+hostname      = "my-lxc-container"
+ostemplate    = "local:vztmpl/ubuntu-22.04-standard_22.04-1_amd64.tar.zst"
+root_password = "change-me-secure-password"
+
+# Optional overrides (uncomment to use)
+# unprivileged    = true
+# rootfs_storage  = "local-lvm"
+# rootfs_size     = "8G"
+# cores           = 2
+# memory          = 1024
+# swap            = 512
+# network_name    = "eth0"
+# network_bridge  = "vmbr0"
+# network_ip      = "192.168.1.100/24"
+# network_gateway = "192.168.1.1"
+# features_nesting = false
+# onboot          = true
+# start           = true
